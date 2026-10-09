@@ -17,6 +17,7 @@ via GitHub Pages.
   and data files; the page races on the guilds' Orphion SR (`perRaid.orphion`), which is
   all-time and untouched by the season scalar, so hero, gap charts and ETA use plain linear
   trends over the full history.
+- `edenseq/` — Eden vs Sequoia, a plain season-SR pairing like the root page.
 - `record/` — Sequoia against the all-time season record ([Shy] ShadowFall, Season 1,
   20,270,919). No poller of its own: the page reads the root `snapshots.json` and draws the
   record as a fixed line, with pace and a projected break date.
