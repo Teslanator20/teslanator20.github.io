@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-28T14:10:32.656Z",
+  "updated": "2026-11-28T14:15:31.270Z",
   "left": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 10,
+    "online": 12,
     "total": 149,
     "members": [
       {
@@ -88,8 +88,8 @@
         "uuid": "0287c2c1-3b96-43c1-ba3e-171b83f77347",
         "rank": "chief",
         "joined": "2026-01-28T16:30:19.875000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "AS2",
         "contributed": 15403090164047,
         "contributionRank": 13,
         "guildRaidsTotal": 6863
@@ -154,8 +154,8 @@
         "uuid": "f8fbe316-e3ae-443c-8350-f0d29537bf3b",
         "rank": "chief",
         "joined": "2026-05-05T21:40:46.605000Z",
-        "online": true,
-        "server": "NA22",
+        "online": false,
+        "server": null,
         "contributed": 7977674035390,
         "contributionRank": 24,
         "guildRaidsTotal": 6284
@@ -429,8 +429,8 @@
         "uuid": "22a60d48-c7eb-48f7-866c-dd97785bb167",
         "rank": "strategist",
         "joined": "2026-01-19T21:42:14.737000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "EU32",
         "contributed": 19484995371534,
         "contributionRank": 11,
         "guildRaidsTotal": 7568
@@ -738,7 +738,7 @@
         "rank": "strategist",
         "joined": "2026-11-11T18:38:21.696000Z",
         "online": true,
-        "server": "NA22",
+        "server": "AS14",
         "contributed": 1031528086974,
         "contributionRank": 69,
         "guildRaidsTotal": 4324
@@ -814,8 +814,8 @@
         "uuid": "2aafc2f8-09c2-4d8f-bdd5-bebc74c2b1b0",
         "rank": "strategist",
         "joined": "2026-08-10T07:39:05.062000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "EU32",
         "contributed": 235851899283,
         "contributionRank": 93,
         "guildRaidsTotal": 91
@@ -1552,8 +1552,8 @@
         "rank": "recruit",
         "joined": "2026-11-21T19:31:30.099000Z",
         "online": true,
-        "server": "AS14",
-        "contributed": 178919295,
+        "server": "NA24",
+        "contributed": 179690715,
         "contributionRank": 132,
         "guildRaidsTotal": 0
       },
@@ -1563,7 +1563,7 @@
         "rank": "recruit",
         "joined": "2026-11-21T19:31:26.129000Z",
         "online": true,
-        "server": "EU8",
+        "server": "EU32",
         "contributed": 169638028,
         "contributionRank": 133,
         "guildRaidsTotal": 0
@@ -1650,7 +1650,7 @@
   "right": {
     "name": "Avicia",
     "prefix": "AVO",
-    "online": 22,
+    "online": 20,
     "total": 146,
     "members": [
       {
@@ -1923,7 +1923,7 @@
         "rank": "chief",
         "joined": "2026-10-24T18:25:24.749000Z",
         "online": true,
-        "server": "EU28",
+        "server": "NA4",
         "contributed": 321380610012,
         "contributionRank": 49,
         "guildRaidsTotal": 2048
@@ -2153,8 +2153,8 @@
         "uuid": "f0f6dc97-aaed-4686-8df3-d17f0228c169",
         "rank": "strategist",
         "joined": "2023-12-29T15:58:59.405000Z",
-        "online": true,
-        "server": "EU8",
+        "online": false,
+        "server": null,
         "contributed": 265743876352,
         "contributionRank": 55,
         "guildRaidsTotal": 306
@@ -2501,17 +2501,6 @@
         "guildRaidsTotal": 635
       },
       {
-        "username": "Navvh_",
-        "uuid": "8f7d2627-631f-42d2-bfa4-4ea7b90690bd",
-        "rank": "captain",
-        "joined": "2026-10-15T20:07:01.025000Z",
-        "online": false,
-        "server": null,
-        "contributed": 116804028058,
-        "contributionRank": 72,
-        "guildRaidsTotal": 0
-      },
-      {
         "username": "oHarrowed",
         "uuid": "963c0c9b-8bf0-48a0-be15-01cde2173ef9",
         "rank": "captain",
@@ -2719,6 +2708,17 @@
         "contributed": 0,
         "contributionRank": 145,
         "guildRaidsTotal": 151
+      },
+      {
+        "username": "Navvh_",
+        "uuid": "8f7d2627-631f-42d2-bfa4-4ea7b90690bd",
+        "rank": "recruiter",
+        "joined": "2026-10-15T20:07:01.025000Z",
+        "online": true,
+        "server": "EU7",
+        "contributed": 116804028058,
+        "contributionRank": 72,
+        "guildRaidsTotal": 45
       },
       {
         "username": "DerpieLegend",
@@ -3132,8 +3132,8 @@
         "uuid": "2bb50d49-34dd-470f-8d94-e74e3648536a",
         "rank": "recruiter",
         "joined": "2026-11-19T11:36:55.356000Z",
-        "online": true,
-        "server": "EU3",
+        "online": false,
+        "server": null,
         "contributed": 0,
         "contributionRank": 139,
         "guildRaidsTotal": 0
@@ -3165,8 +3165,8 @@
         "uuid": "1a19f623-33ba-4036-b06c-3e3299e09eec",
         "rank": "recruit",
         "joined": "2026-11-26T16:15:39.118000Z",
-        "online": true,
-        "server": "EU25",
+        "online": false,
+        "server": null,
         "contributed": 20734232904,
         "contributionRank": 108,
         "guildRaidsTotal": 56
