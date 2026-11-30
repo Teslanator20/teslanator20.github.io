@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-30T15:10:33.484Z",
+  "updated": "2026-11-30T15:15:35.623Z",
   "left": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 15,
+    "online": 12,
     "total": 147,
     "members": [
       {
@@ -33,8 +33,8 @@
         "uuid": "f129b394-0e59-4681-b051-b2c102f12dd6",
         "rank": "chief",
         "joined": "2024-10-28T19:08:55.996000Z",
-        "online": true,
-        "server": "NA2",
+        "online": false,
+        "server": null,
         "contributed": 41998524187933,
         "contributionRank": 2,
         "guildRaidsTotal": 20588
@@ -88,8 +88,8 @@
         "uuid": "0287c2c1-3b96-43c1-ba3e-171b83f77347",
         "rank": "chief",
         "joined": "2026-01-28T16:30:19.875000Z",
-        "online": true,
-        "server": "AS16",
+        "online": false,
+        "server": null,
         "contributed": 15403090164047,
         "contributionRank": 13,
         "guildRaidsTotal": 6863
@@ -165,8 +165,8 @@
         "uuid": "74de4a1f-f621-486c-9df5-4e746629abe5",
         "rank": "chief",
         "joined": "2026-04-22T14:28:11.089000Z",
-        "online": true,
-        "server": "EU22",
+        "online": false,
+        "server": null,
         "contributed": 7479998729428,
         "contributionRank": 26,
         "guildRaidsTotal": 2888
@@ -1404,6 +1404,17 @@
         "guildRaidsTotal": 26
       },
       {
+        "username": "iRiiven",
+        "uuid": "8c2b82b5-9156-4d07-b8fb-308e45b5723e",
+        "rank": "recruiter",
+        "joined": "2026-11-30T15:08:35.221000Z",
+        "online": false,
+        "server": null,
+        "contributed": 0,
+        "contributionRank": 147,
+        "guildRaidsTotal": 0
+      },
+      {
         "username": "fweshy_",
         "uuid": "b923251f-ac23-42c9-9cda-cd1ff3ee77fc",
         "rank": "recruit",
@@ -1611,17 +1622,6 @@
         "contributed": 0,
         "contributionRank": 145,
         "guildRaidsTotal": 39
-      },
-      {
-        "username": "iRiiven",
-        "uuid": "8c2b82b5-9156-4d07-b8fb-308e45b5723e",
-        "rank": "recruit",
-        "joined": "2026-11-30T15:08:35.221000Z",
-        "online": false,
-        "server": null,
-        "contributed": 0,
-        "contributionRank": 147,
-        "guildRaidsTotal": 0
       }
     ]
   },
@@ -1713,11 +1713,11 @@
         "uuid": "24a616c5-6150-440c-8470-7dc2b89eece5",
         "rank": "chief",
         "joined": "2026-07-01T14:53:03.097000Z",
-        "online": true,
-        "server": "AS10",
+        "online": false,
+        "server": null,
         "contributed": 4442434475479,
         "contributionRank": 8,
-        "guildRaidsTotal": 6397
+        "guildRaidsTotal": 6398
       },
       {
         "username": "The_PixelChicken",
@@ -2219,8 +2219,8 @@
         "uuid": "fc999408-9600-4a6f-88d7-b1ffd9756153",
         "rank": "captain",
         "joined": "2026-03-01T06:50:08.841000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "EU18",
         "contributed": 768516352092,
         "contributionRank": 31,
         "guildRaidsTotal": 447
