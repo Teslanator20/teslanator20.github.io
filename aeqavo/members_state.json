@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-04T00:00:58.664Z",
+  "updated": "2026-12-04T00:05:25.167Z",
   "left": {
     "name": "Aequitas",
     "prefix": "Aeq",
-    "online": 1,
+    "online": 0,
     "total": 147,
     "members": [
       {
@@ -1023,8 +1023,8 @@
         "uuid": "20c2c5af-9162-46f0-94fa-c27adc808642",
         "rank": "recruit",
         "joined": "2026-11-26T16:22:28.982000Z",
-        "online": true,
-        "server": "NA25",
+        "online": false,
+        "server": null,
         "contributed": 10367116452,
         "contributionRank": 80,
         "guildRaidsTotal": 83
@@ -1628,8 +1628,8 @@
   "right": {
     "name": "Avicia",
     "prefix": "AVO",
-    "online": 9,
-    "total": 145,
+    "online": 10,
+    "total": 146,
     "members": [
       {
         "username": "Krokofant",
@@ -1648,7 +1648,7 @@
         "rank": "chief",
         "joined": "2026-02-15T03:29:11.742000Z",
         "online": true,
-        "server": "NA6",
+        "server": "NA23",
         "contributed": 19034278054074,
         "contributionRank": 1,
         "guildRaidsTotal": 7674
@@ -1757,8 +1757,8 @@
         "uuid": "c94564fb-9946-418d-a22c-50c145e66f18",
         "rank": "chief",
         "joined": "2025-07-02T19:02:45.000000Z",
-        "online": true,
-        "server": "NA6",
+        "online": false,
+        "server": null,
         "contributed": 2226602504340,
         "contributionRank": 14,
         "guildRaidsTotal": 1148
@@ -1867,8 +1867,8 @@
         "uuid": "8813f4e0-65ce-45fa-a7ee-95445fd0701e",
         "rank": "chief",
         "joined": "2026-10-05T14:00:01.764000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA32",
         "contributed": 707555697849,
         "contributionRank": 33,
         "guildRaidsTotal": 1290
@@ -3224,6 +3224,17 @@
         "server": null,
         "contributed": 0,
         "contributionRank": 145,
+        "guildRaidsTotal": 0
+      },
+      {
+        "username": "zornez",
+        "uuid": "35047971-76d5-4d91-afad-b0ca68cef781",
+        "rank": "recruit",
+        "joined": "2026-12-04T00:02:39.771000Z",
+        "online": true,
+        "server": "EU29",
+        "contributed": 0,
+        "contributionRank": 146,
         "guildRaidsTotal": 0
       }
     ]
