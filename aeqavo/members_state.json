@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-11T05:25:28.286Z",
+  "updated": "2026-12-11T05:30:42.003Z",
   "left": {
     "name": "Aequitas",
     "prefix": "Aeq",
-    "online": 4,
+    "online": 5,
     "total": 148,
     "members": [
       {
@@ -22,8 +22,8 @@
         "uuid": "f05d3fa5-1c2c-4acf-8925-af1d4894d3d7",
         "rank": "chief",
         "joined": "2024-02-20T14:52:55.148000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "AS2",
         "contributed": 25261684724017,
         "contributionRank": 1,
         "guildRaidsTotal": 10845
@@ -198,8 +198,8 @@
         "uuid": "2f3a3d99-94d2-4f3f-9d8b-ea7e7998669b",
         "rank": "chief",
         "joined": "2026-11-21T01:11:32.290000Z",
-        "online": true,
-        "server": "NA6",
+        "online": false,
+        "server": null,
         "contributed": 606476312442,
         "contributionRank": 35,
         "guildRaidsTotal": 9823
@@ -781,11 +781,11 @@
         "uuid": "57ddfdfa-def5-438f-8c47-b61933ad58c2",
         "rank": "recruiter",
         "joined": "2026-09-13T04:27:01.181000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "AS6",
         "contributed": 33693128469,
         "contributionRank": 65,
-        "guildRaidsTotal": 0
+        "guildRaidsTotal": 49
       },
       {
         "username": "Yourint",
@@ -1173,6 +1173,17 @@
         "guildRaidsTotal": 5
       },
       {
+        "username": "BratCorrecter",
+        "uuid": "5dc0bf5a-b60a-4616-b781-24d669c8a3a3",
+        "rank": "recruit",
+        "joined": "2026-12-04T06:16:52.416000Z",
+        "online": true,
+        "server": "NA30",
+        "contributed": 25030409,
+        "contributionRank": 101,
+        "guildRaidsTotal": 0
+      },
+      {
         "username": "PanKot111",
         "uuid": "79ea8028-0b15-42d0-bb37-24eb8f141727",
         "rank": "recruit",
@@ -1180,17 +1191,6 @@
         "online": false,
         "server": null,
         "contributed": 23962180,
-        "contributionRank": 101,
-        "guildRaidsTotal": 0
-      },
-      {
-        "username": "BratCorrecter",
-        "uuid": "5dc0bf5a-b60a-4616-b781-24d669c8a3a3",
-        "rank": "recruit",
-        "joined": "2026-12-04T06:16:52.416000Z",
-        "online": true,
-        "server": "NA30",
-        "contributed": 23818863,
         "contributionRank": 102,
         "guildRaidsTotal": 0
       },
@@ -1659,8 +1659,8 @@
         "rank": "chief",
         "joined": "2026-02-15T03:29:11.742000Z",
         "online": true,
-        "server": "NA9",
-        "contributed": 20231680004280,
+        "server": "NA19",
+        "contributed": 20234271783393,
         "contributionRank": 1,
         "guildRaidsTotal": 8132
       },
@@ -2792,7 +2792,7 @@
         "rank": "recruiter",
         "joined": "2026-08-05T07:37:05.625000Z",
         "online": true,
-        "server": "AS7",
+        "server": "NA31",
         "contributed": 46947790768,
         "contributionRank": 89,
         "guildRaidsTotal": 169
