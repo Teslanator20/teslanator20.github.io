@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-12T15:20:28.767Z",
+  "updated": "2026-12-12T15:25:27.705Z",
   "left": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 9,
+    "online": 8,
     "total": 147,
     "members": [
       {
@@ -231,11 +231,11 @@
         "uuid": "ac5636c3-20da-44a1-9ad9-c443643f4d9d",
         "rank": "chief",
         "joined": "2026-06-11T21:50:58.261000Z",
-        "online": true,
-        "server": "NA20",
-        "contributed": 3550794372883,
+        "online": false,
+        "server": null,
+        "contributed": 3553386151996,
         "contributionRank": 40,
-        "guildRaidsTotal": 1376
+        "guildRaidsTotal": 1378
       },
       {
         "username": "pat_crafter07",
@@ -474,7 +474,7 @@
         "rank": "strategist",
         "joined": "2025-01-08T10:43:48.002000Z",
         "online": true,
-        "server": "EU4",
+        "server": "EU8",
         "contributed": 9437988008640,
         "contributionRank": 21,
         "guildRaidsTotal": 4204
@@ -585,9 +585,9 @@
         "joined": "2026-07-25T11:10:46.551000Z",
         "online": true,
         "server": "NA20",
-        "contributed": 3874709773935,
+        "contributed": 3877301553048,
         "contributionRank": 37,
-        "guildRaidsTotal": 1721
+        "guildRaidsTotal": 1723
       },
       {
         "username": "YouAreRexist",
@@ -1338,6 +1338,17 @@
         "guildRaidsTotal": 221
       },
       {
+        "username": "Qira_Gavel",
+        "uuid": "387bd456-e1aa-4615-aa79-1c90ae3ef3dd",
+        "rank": "recruiter",
+        "joined": "2026-12-11T23:06:58.561000Z",
+        "online": true,
+        "server": "NA20",
+        "contributed": 64794477825,
+        "contributionRank": 113,
+        "guildRaidsTotal": 441
+      },
+      {
         "username": "modcraft",
         "uuid": "fa00a32e-a928-49ea-8b54-f6e629000f73",
         "rank": "recruiter",
@@ -1345,19 +1356,8 @@
         "online": false,
         "server": null,
         "contributed": 62202698712,
-        "contributionRank": 113,
-        "guildRaidsTotal": 0
-      },
-      {
-        "username": "Qira_Gavel",
-        "uuid": "387bd456-e1aa-4615-aa79-1c90ae3ef3dd",
-        "rank": "recruiter",
-        "joined": "2026-12-11T23:06:58.561000Z",
-        "online": true,
-        "server": "NA20",
-        "contributed": 62202698712,
         "contributionRank": 114,
-        "guildRaidsTotal": 439
+        "guildRaidsTotal": 0
       },
       {
         "username": "finkster42",
@@ -1552,7 +1552,7 @@
         "rank": "recruit",
         "joined": "2026-11-21T19:31:26.129000Z",
         "online": true,
-        "server": "EU21",
+        "server": "EU9",
         "contributed": 279750003,
         "contributionRank": 132,
         "guildRaidsTotal": 0
@@ -1628,7 +1628,7 @@
   "right": {
     "name": "Avicia",
     "prefix": "AVO",
-    "online": 15,
+    "online": 14,
     "total": 143,
     "members": [
       {
@@ -1801,8 +1801,8 @@
         "uuid": "67bc8c7d-a9ad-48a5-9462-49b6bdcf4c7f",
         "rank": "chief",
         "joined": "2026-07-07T03:53:09.619000Z",
-        "online": true,
-        "server": "NA20",
+        "online": false,
+        "server": null,
         "contributed": 1254426367357,
         "contributionRank": 20,
         "guildRaidsTotal": 1052
@@ -1867,8 +1867,8 @@
         "uuid": "19e3b0c9-0bb6-42cf-9813-5215a426ab38",
         "rank": "chief",
         "joined": "2025-09-14T13:48:38.719000Z",
-        "online": true,
-        "server": "NA2",
+        "online": false,
+        "server": null,
         "contributed": 755880290490,
         "contributionRank": 31,
         "guildRaidsTotal": 506
@@ -2362,8 +2362,8 @@
         "uuid": "14e19bfe-ddfc-47f7-b16a-610b69f31d10",
         "rank": "captain",
         "joined": "2022-08-06T03:02:58.205000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "AS15",
         "contributed": 175066042785,
         "contributionRank": 59,
         "guildRaidsTotal": 104
