@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:30:43.791Z",
+  "updated": "2026-12-14T15:40:34.441Z",
   "left": {
     "name": "Hesperides",
     "prefix": "HSP",
@@ -44,8 +44,8 @@
         "uuid": "1a8cc39e-d7fb-4e21-a124-0a19ed81936c",
         "rank": "chief",
         "joined": "2024-04-22T18:27:21.070000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "EU29",
         "contributed": 420315308461,
         "contributionRank": 15,
         "guildRaidsTotal": 2529
@@ -199,10 +199,10 @@
         "rank": "captain",
         "joined": "2026-10-13T01:03:53.692000Z",
         "online": true,
-        "server": "NA22",
-        "contributed": 867557837395,
+        "server": "NA21",
+        "contributed": 868405094562,
         "contributionRank": 7,
-        "guildRaidsTotal": 2073
+        "guildRaidsTotal": 2074
       },
       {
         "username": "Bynt",
@@ -210,10 +210,10 @@
         "rank": "captain",
         "joined": "2026-08-29T02:14:39.146000Z",
         "online": true,
-        "server": "NA22",
-        "contributed": 547709357546,
+        "server": "NA21",
+        "contributed": 548556614713,
         "contributionRank": 9,
-        "guildRaidsTotal": 2741
+        "guildRaidsTotal": 2742
       },
       {
         "username": "LuckyMudStar",
@@ -264,8 +264,8 @@
         "uuid": "544790ca-0afd-4531-823d-732dcd102253",
         "rank": "captain",
         "joined": "2026-01-18T22:16:53.484000Z",
-        "online": true,
-        "server": "EU6",
+        "online": false,
+        "server": null,
         "contributed": 328647238271,
         "contributionRank": 17,
         "guildRaidsTotal": 1155
@@ -663,7 +663,7 @@
         "online": false,
         "server": null,
         "contributed": 4116809334,
-        "contributionRank": 86,
+        "contributionRank": 87,
         "guildRaidsTotal": 73
       },
       {
@@ -694,7 +694,7 @@
         "rank": "recruiter",
         "joined": "2026-11-17T04:40:03.295000Z",
         "online": true,
-        "server": "EU27",
+        "server": "EU28",
         "contributed": 164020267702,
         "contributionRank": 34,
         "guildRaidsTotal": 2607
@@ -891,8 +891,8 @@
         "uuid": "6ed0cc45-8b4d-47b8-b1dc-433ebc93702b",
         "rank": "recruiter",
         "joined": "2026-09-05T18:26:23.297000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "EU30",
         "contributed": 16074730658,
         "contributionRank": 69,
         "guildRaidsTotal": 864
@@ -1393,6 +1393,17 @@
         "guildRaidsTotal": 0
       },
       {
+        "username": "veyselcan40",
+        "uuid": "a267d24e-8992-4327-b969-ed2209987c98",
+        "rank": "recruit",
+        "joined": "2026-12-13T17:14:59.009000Z",
+        "online": false,
+        "server": null,
+        "contributed": 4236285835,
+        "contributionRank": 86,
+        "guildRaidsTotal": 240
+      },
+      {
         "username": "FlawedByReality",
         "uuid": "eb6936e6-a91b-45fa-ac90-d347552027ee",
         "rank": "recruit",
@@ -1400,19 +1411,8 @@
         "online": false,
         "server": null,
         "contributed": 3389028668,
-        "contributionRank": 87,
-        "guildRaidsTotal": 114
-      },
-      {
-        "username": "veyselcan40",
-        "uuid": "a267d24e-8992-4327-b969-ed2209987c98",
-        "rank": "recruit",
-        "joined": "2026-12-13T17:14:59.009000Z",
-        "online": true,
-        "server": "NA22",
-        "contributed": 3389028668,
         "contributionRank": 88,
-        "guildRaidsTotal": 239
+        "guildRaidsTotal": 114
       },
       {
         "username": "KianTheDuck",
@@ -1529,7 +1529,7 @@
   "right": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 11,
+    "online": 10,
     "total": 149,
     "members": [
       {
@@ -1538,7 +1538,7 @@
         "rank": "owner",
         "joined": "2023-03-14T19:21:11.556000Z",
         "online": true,
-        "server": "EU25",
+        "server": "EU6",
         "contributed": 41559587130111,
         "contributionRank": 3,
         "guildRaidsTotal": 20173
@@ -1593,7 +1593,7 @@
         "rank": "chief",
         "joined": "2025-06-26T23:08:53.862000Z",
         "online": true,
-        "server": "NA22",
+        "server": "EU25",
         "contributed": 27400310703546,
         "contributionRank": 6,
         "guildRaidsTotal": 0
@@ -2142,11 +2142,11 @@
         "uuid": "70a6954a-4333-40fb-8f8f-af0275b376b0",
         "rank": "strategist",
         "joined": "2026-07-19T12:50:30.818000Z",
-        "online": true,
-        "server": "NA26",
+        "online": false,
+        "server": null,
         "contributed": 3305048125263,
         "contributionRank": 44,
-        "guildRaidsTotal": 1304
+        "guildRaidsTotal": 0
       },
       {
         "username": "Ramtsu",
@@ -2253,7 +2253,7 @@
         "rank": "strategist",
         "joined": "2026-09-13T11:08:25.317000Z",
         "online": true,
-        "server": "NA5",
+        "server": "EU6",
         "contributed": 1155933484398,
         "contributionRank": 65,
         "guildRaidsTotal": 516
@@ -2780,8 +2780,8 @@
         "uuid": "387bd456-e1aa-4615-aa79-1c90ae3ef3dd",
         "rank": "recruiter",
         "joined": "2026-12-11T23:06:58.561000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "EU6",
         "contributed": 186608096136,
         "contributionRank": 99,
         "guildRaidsTotal": 488
@@ -3077,8 +3077,8 @@
         "uuid": "10061b12-7449-4a75-957a-bb37dd8a6cf4",
         "rank": "recruit",
         "joined": "2026-12-13T09:57:59.526000Z",
-        "online": true,
-        "server": "EU30",
+        "online": false,
+        "server": null,
         "contributed": 2591779113,
         "contributionRank": 133,
         "guildRaidsTotal": 32
@@ -3101,7 +3101,7 @@
         "joined": "2026-11-21T19:31:30.099000Z",
         "online": true,
         "server": "EU23",
-        "contributed": 278893519,
+        "contributed": 278979645,
         "contributionRank": 135,
         "guildRaidsTotal": 0
       },
