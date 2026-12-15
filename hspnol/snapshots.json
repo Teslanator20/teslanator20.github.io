@@ -76427,112 +76427,6 @@
       }
     },
     {
-      "ts": "2026-12-01T22:30:51.207Z",
-      "season": 33,
-      "left": {
-        "name": "Hesperides",
-        "prefix": "HSP",
-        "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
-        "level": 121,
-        "xpPercent": 20,
-        "territories": 0,
-        "wars": 754,
-        "raids": 40639,
-        "seasonNumber": 33,
-        "seasonSr": 2397462,
-        "online": 25,
-        "memberCount": 134,
-        "perRaid": {
-          "grootslang": {
-            "rank": 13,
-            "sr": 1760440,
-            "completions": 4402,
-            "gambits": 45659
-          },
-          "nameless": {
-            "rank": 7,
-            "sr": 3260080,
-            "completions": 8100,
-            "gambits": 85475
-          },
-          "colossus": {
-            "rank": 7,
-            "sr": 2733590,
-            "completions": 6596,
-            "gambits": 72650
-          },
-          "orphion": {
-            "rank": 2,
-            "sr": 7759270,
-            "completions": 18890,
-            "gambits": 205096
-          },
-          "fruma": {
-            "rank": 8,
-            "sr": 1042170,
-            "completions": 2651,
-            "gambits": 27125
-          }
-        },
-        "aggDamageDealt": 3614963863484,
-        "aggDamageTaken": 10920299369,
-        "aggDeaths": 62146,
-        "aggGambits": 518962,
-        "aggHealed": 371117788195
-      },
-      "right": {
-        "name": "Sequoia",
-        "prefix": "SEQ",
-        "uuid": "ee860b7c-9a1d-49cf-9f19-ab673ba0f23b",
-        "level": 270,
-        "xpPercent": 76,
-        "territories": 58,
-        "wars": 187111,
-        "raids": 183902,
-        "seasonNumber": 33,
-        "seasonSr": 8318563,
-        "online": 8,
-        "memberCount": 146,
-        "perRaid": {
-          "grootslang": {
-            "rank": 1,
-            "sr": 20699980,
-            "completions": 48441,
-            "gambits": 558829
-          },
-          "nameless": {
-            "rank": 1,
-            "sr": 28259180,
-            "completions": 67891,
-            "gambits": 755599
-          },
-          "colossus": {
-            "rank": 1,
-            "sr": 12055630,
-            "completions": 29418,
-            "gambits": 319958
-          },
-          "orphion": {
-            "rank": 1,
-            "sr": 8626420,
-            "completions": 20485,
-            "gambits": 231709
-          },
-          "fruma": {
-            "rank": 1,
-            "sr": 7421600,
-            "completions": 17667,
-            "gambits": 199702
-          }
-        },
-        "aggDamageDealt": 6449966193751,
-        "aggDamageTaken": 15442522125,
-        "aggDeaths": 150665,
-        "aggGambits": 955052,
-        "aggHealed": 828257871905
-      }
-    },
-    {
       "ts": "2026-12-01T23:00:57.210Z",
       "season": 33,
       "left": {
@@ -221751,9 +221645,115 @@
         "aggGambits": 990358,
         "aggHealed": 844058775531
       }
+    },
+    {
+      "ts": "2026-12-15T22:35:25.942Z",
+      "season": 33,
+      "left": {
+        "name": "Hesperides",
+        "prefix": "HSP",
+        "uuid": "936a9322-9b4d-4f6e-a145-173cafb57ca4",
+        "level": 122,
+        "xpPercent": 59,
+        "territories": 0,
+        "wars": 765,
+        "raids": 42305,
+        "seasonNumber": 33,
+        "seasonSr": 2870062,
+        "online": 16,
+        "memberCount": 140,
+        "perRaid": {
+          "grootslang": {
+            "rank": 13,
+            "sr": 1778510,
+            "completions": 4446,
+            "gambits": 46131
+          },
+          "nameless": {
+            "rank": 7,
+            "sr": 3293540,
+            "completions": 8184,
+            "gambits": 86352
+          },
+          "colossus": {
+            "rank": 7,
+            "sr": 2844720,
+            "completions": 6871,
+            "gambits": 75584
+          },
+          "orphion": {
+            "rank": 2,
+            "sr": 8269710,
+            "completions": 20091,
+            "gambits": 218815
+          },
+          "fruma": {
+            "rank": 8,
+            "sr": 1065560,
+            "completions": 2713,
+            "gambits": 27719
+          }
+        },
+        "aggDamageDealt": 3503173322182,
+        "aggDamageTaken": 11008916977,
+        "aggDeaths": 61244,
+        "aggGambits": 515141,
+        "aggHealed": 631353883109
+      },
+      "right": {
+        "name": "Sequoia",
+        "prefix": "SEQ",
+        "uuid": "ee860b7c-9a1d-49cf-9f19-ab673ba0f23b",
+        "level": 271,
+        "xpPercent": 59,
+        "territories": 38,
+        "wars": 188611,
+        "raids": 185202,
+        "seasonNumber": 33,
+        "seasonSr": 12726866,
+        "online": 11,
+        "memberCount": 146,
+        "perRaid": {
+          "grootslang": {
+            "rank": 1,
+            "sr": 20826800,
+            "completions": 48735,
+            "gambits": 562263
+          },
+          "nameless": {
+            "rank": 1,
+            "sr": 28270930,
+            "completions": 67919,
+            "gambits": 755908
+          },
+          "colossus": {
+            "rank": 1,
+            "sr": 12137500,
+            "completions": 29611,
+            "gambits": 322159
+          },
+          "orphion": {
+            "rank": 1,
+            "sr": 8902910,
+            "completions": 21140,
+            "gambits": 239124
+          },
+          "fruma": {
+            "rank": 1,
+            "sr": 7474710,
+            "completions": 17797,
+            "gambits": 201103
+          }
+        },
+        "aggDamageDealt": 6644922354855,
+        "aggDamageTaken": 15506805493,
+        "aggDeaths": 158760,
+        "aggGambits": 990361,
+        "aggHealed": 844058854037
+      }
     }
   ],
-  "updated": "2026-12-15T22:30:43.843Z",
+  "updated": "2026-12-15T22:35:25.942Z",
   "config": {
     "left": {
       "name": "Hesperides",
