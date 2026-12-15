@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T17:40:31.352Z",
+  "updated": "2026-12-15T17:50:31.007Z",
   "left": {
     "name": "Aequitas",
     "prefix": "Aeq",
-    "online": 4,
+    "online": 2,
     "total": 149,
     "members": [
       {
@@ -220,8 +220,8 @@
         "uuid": "4b1a7a38-6640-4924-985f-859668cf4d5f",
         "rank": "chief",
         "joined": "2026-11-28T17:09:16.054000Z",
-        "online": true,
-        "server": "NA2",
+        "online": false,
+        "server": null,
         "contributed": 458744903001,
         "contributionRank": 40,
         "guildRaidsTotal": 0
@@ -242,8 +242,8 @@
         "uuid": "aa77421a-aa7e-46a8-add4-a367b9f7f0f5",
         "rank": "chief",
         "joined": "2026-09-15T17:21:38.410000Z",
-        "online": true,
-        "server": "EU18",
+        "online": false,
+        "server": null,
         "contributed": 261792063936,
         "contributionRank": 44,
         "guildRaidsTotal": 104
@@ -1650,8 +1650,8 @@
   "right": {
     "name": "Avicia",
     "prefix": "AVO",
-    "online": 13,
-    "total": 144,
+    "online": 12,
+    "total": 145,
     "members": [
       {
         "username": "Krokofant",
@@ -1702,11 +1702,11 @@
         "uuid": "e73495e8-dfba-4b8b-8cb4-16ca471f2967",
         "rank": "chief",
         "joined": "2025-03-16T22:12:13.579000Z",
-        "online": true,
-        "server": "EU24",
+        "online": false,
+        "server": null,
         "contributed": 5900907595492,
         "contributionRank": 4,
-        "guildRaidsTotal": 3156
+        "guildRaidsTotal": 3159
       },
       {
         "username": "ScomoBrothl",
@@ -1779,8 +1779,8 @@
         "uuid": "c94564fb-9946-418d-a22c-50c145e66f18",
         "rank": "chief",
         "joined": "2025-07-02T19:02:45.000000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA20",
         "contributed": 2335457227086,
         "contributionRank": 14,
         "guildRaidsTotal": 1190
@@ -1824,7 +1824,7 @@
         "rank": "chief",
         "joined": "2026-10-05T14:00:01.764000Z",
         "online": true,
-        "server": "NA7",
+        "server": "NA19",
         "contributed": 1282930660935,
         "contributionRank": 20,
         "guildRaidsTotal": 1512
@@ -1846,7 +1846,7 @@
         "rank": "chief",
         "joined": "2025-02-08T16:17:14.308000Z",
         "online": true,
-        "server": "NA7",
+        "server": "NA19",
         "contributed": 1166776588781,
         "contributionRank": 22,
         "guildRaidsTotal": 664
@@ -2006,6 +2006,17 @@
         "guildRaidsTotal": 0
       },
       {
+        "username": "PugNico",
+        "uuid": "57ff151a-c199-472f-8871-636a53049a10",
+        "rank": "chief",
+        "joined": "2026-12-15T10:58:34.179000Z",
+        "online": false,
+        "server": null,
+        "contributed": 0,
+        "contributionRank": 144,
+        "guildRaidsTotal": 201
+      },
+      {
         "username": "alopekis",
         "uuid": "d3998dbd-4707-4486-a2a5-1af0c3287cfb",
         "rank": "strategist",
@@ -2160,17 +2171,6 @@
         "guildRaidsTotal": 0
       },
       {
-        "username": "PugNico",
-        "uuid": "57ff151a-c199-472f-8871-636a53049a10",
-        "rank": "strategist",
-        "joined": "2026-12-15T10:58:34.179000Z",
-        "online": false,
-        "server": null,
-        "contributed": 0,
-        "contributionRank": 144,
-        "guildRaidsTotal": 201
-      },
-      {
         "username": "0000000",
         "uuid": "c3421e3b-d633-4ad5-a5ee-6b3c8ec84589",
         "rank": "captain",
@@ -2319,7 +2319,7 @@
         "rank": "captain",
         "joined": "2025-10-22T09:40:52.120000Z",
         "online": true,
-        "server": "EU22",
+        "server": "EU9",
         "contributed": 255648906108,
         "contributionRank": 51,
         "guildRaidsTotal": 210
@@ -2473,7 +2473,7 @@
         "rank": "captain",
         "joined": "2026-11-23T16:28:24.738000Z",
         "online": true,
-        "server": "EU22",
+        "server": "EU9",
         "contributed": 72571082267,
         "contributionRank": 77,
         "guildRaidsTotal": 0
@@ -2813,8 +2813,8 @@
         "uuid": "c7f99325-91a9-46ec-befa-fdbc7506ea37",
         "rank": "recruiter",
         "joined": "2026-11-13T10:27:15.148000Z",
-        "online": true,
-        "server": "AS8",
+        "online": false,
+        "server": null,
         "contributed": 25917791130,
         "contributionRank": 95,
         "guildRaidsTotal": 10
@@ -3236,6 +3236,17 @@
         "contributed": 0,
         "contributionRank": 143,
         "guildRaidsTotal": 19
+      },
+      {
+        "username": "Jpop123",
+        "uuid": "f30618e8-9321-4b1e-92fc-d696fc36d211",
+        "rank": "recruit",
+        "joined": "2026-12-15T17:45:28.854000Z",
+        "online": false,
+        "server": null,
+        "contributed": 0,
+        "contributionRank": 145,
+        "guildRaidsTotal": 7
       }
     ]
   }
