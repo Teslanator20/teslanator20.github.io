@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T09:10:35.891Z",
+  "updated": "2026-12-16T09:15:32.879Z",
   "left": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 11,
+    "online": 12,
     "total": 150,
     "members": [
       {
@@ -99,8 +99,8 @@
         "uuid": "0287c2c1-3b96-43c1-ba3e-171b83f77347",
         "rank": "chief",
         "joined": "2026-01-28T16:30:19.875000Z",
-        "online": true,
-        "server": "EU4",
+        "online": false,
+        "server": null,
         "contributed": 15892936416404,
         "contributionRank": 13,
         "guildRaidsTotal": 7055
@@ -110,8 +110,8 @@
         "uuid": "070af99c-cd21-4923-92e4-8809b3d99f0d",
         "rank": "chief",
         "joined": "2025-08-08T22:29:03.502000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA20",
         "contributed": 13366273103611,
         "contributionRank": 15,
         "guildRaidsTotal": 8053
@@ -221,7 +221,7 @@
         "rank": "chief",
         "joined": "2026-07-03T23:17:16.878000Z",
         "online": true,
-        "server": "NA20",
+        "server": "NA19",
         "contributed": 4380109233658,
         "contributionRank": 35,
         "guildRaidsTotal": 1702
@@ -1408,8 +1408,8 @@
         "uuid": "57407510-4afd-46a5-a5f4-afa7163d0bdf",
         "rank": "recruiter",
         "joined": "2026-11-16T05:34:16.868000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA3",
         "contributed": 2591779113,
         "contributionRank": 136,
         "guildRaidsTotal": 24
@@ -1661,7 +1661,7 @@
   "right": {
     "name": "Avicia",
     "prefix": "AVO",
-    "online": 4,
+    "online": 3,
     "total": 144,
     "members": [
       {
@@ -3172,17 +3172,6 @@
         "guildRaidsTotal": 0
       },
       {
-        "username": "Jogpants",
-        "uuid": "aff4e30e-edab-4560-90b4-de5285b46fb0",
-        "rank": "recruiter",
-        "joined": "2026-12-15T05:20:11.115000Z",
-        "online": true,
-        "server": "NA8",
-        "contributed": 0,
-        "contributionRank": 142,
-        "guildRaidsTotal": 19
-      },
-      {
         "username": "AgentCubed",
         "uuid": "b2ed3330-97dd-4b9f-894f-3805b59fb20c",
         "rank": "recruit",
@@ -3236,6 +3225,17 @@
         "contributed": 0,
         "contributionRank": 141,
         "guildRaidsTotal": 182
+      },
+      {
+        "username": "Jogpants",
+        "uuid": "aff4e30e-edab-4560-90b4-de5285b46fb0",
+        "rank": "recruit",
+        "joined": "2026-12-15T05:20:11.115000Z",
+        "online": false,
+        "server": null,
+        "contributed": 0,
+        "contributionRank": 142,
+        "guildRaidsTotal": 19
       },
       {
         "username": "Jpop123",
