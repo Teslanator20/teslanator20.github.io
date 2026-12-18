@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T07:05:31.437Z",
+  "updated": "2026-12-18T07:09:53.227Z",
   "left": {
     "name": "Hesperides",
     "prefix": "HSP",
-    "online": 8,
+    "online": 6,
     "total": 145,
     "members": [
       {
@@ -352,8 +352,8 @@
         "uuid": "fd62ffe9-c897-41ef-ab2b-6153cb4ad350",
         "rank": "captain",
         "joined": "2026-07-05T06:37:37.391000Z",
-        "online": true,
-        "server": "AS10",
+        "online": false,
+        "server": null,
         "contributed": 188301600494,
         "contributionRank": 29,
         "guildRaidsTotal": 456
@@ -418,8 +418,8 @@
         "uuid": "da284600-6129-4e2e-8b35-89d60bd95c5c",
         "rank": "captain",
         "joined": "2026-07-17T18:55:13.495000Z",
-        "online": true,
-        "server": "NA21",
+        "online": false,
+        "server": null,
         "contributed": 157179351032,
         "contributionRank": 36,
         "guildRaidsTotal": 412
@@ -1441,8 +1441,8 @@
         "uuid": "3f5ffe41-aff1-428d-9738-f01550cd4f62",
         "rank": "recruit",
         "joined": "2026-12-14T00:14:59.536000Z",
-        "online": true,
-        "server": "EU6",
+        "online": false,
+        "server": null,
         "contributed": 15564190,
         "contributionRank": 100,
         "guildRaidsTotal": 0
@@ -1584,8 +1584,8 @@
         "uuid": "cc289d23-4fd4-4339-9585-b3a229c96f0f",
         "rank": "recruit",
         "joined": "2026-12-15T04:54:00.077000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA26",
         "contributed": 0,
         "contributionRank": 144,
         "guildRaidsTotal": 0
@@ -1606,7 +1606,7 @@
   "right": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 12,
+    "online": 13,
     "total": 149,
     "members": [
       {
@@ -2208,11 +2208,11 @@
         "uuid": "70a6954a-4333-40fb-8f8f-af0275b376b0",
         "rank": "strategist",
         "joined": "2026-07-19T12:50:30.818000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "AS11",
         "contributed": 3305053546825,
         "contributionRank": 43,
-        "guildRaidsTotal": 0
+        "guildRaidsTotal": 1304
       },
       {
         "username": "Ramtsu",
@@ -3023,7 +3023,7 @@
         "rank": "recruit",
         "joined": "2026-12-16T02:02:00.987000Z",
         "online": true,
-        "server": "NA19",
+        "server": "NA9",
         "contributed": 158098525893,
         "contributionRank": 100,
         "guildRaidsTotal": 9155
@@ -3034,7 +3034,7 @@
         "rank": "recruit",
         "joined": "2026-12-16T03:40:43.730000Z",
         "online": true,
-        "server": "NA19",
+        "server": "NA9",
         "contributed": 132180734763,
         "contributionRank": 101,
         "guildRaidsTotal": 5734
@@ -3056,7 +3056,7 @@
         "rank": "recruit",
         "joined": "2026-12-16T02:26:51.870000Z",
         "online": true,
-        "server": "NA19",
+        "server": "NA9",
         "contributed": 95895827181,
         "contributionRank": 110,
         "guildRaidsTotal": 3805
