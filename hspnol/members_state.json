@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:10:36.073Z",
+  "updated": "2026-12-22T07:15:38.938Z",
   "left": {
     "name": "Hesperides",
     "prefix": "HSP",
@@ -66,8 +66,8 @@
         "uuid": "ad4658b1-2b9a-4712-ad78-c7def23b5dfc",
         "rank": "chief",
         "joined": "2025-06-23T21:58:03.949000Z",
-        "online": true,
-        "server": "NA4",
+        "online": false,
+        "server": null,
         "contributed": 200918988445,
         "contributionRank": 29,
         "guildRaidsTotal": 1767
@@ -231,8 +231,8 @@
         "uuid": "8ecca5d6-88ef-4242-8c12-450c85e04fd8",
         "rank": "captain",
         "joined": "2026-01-18T21:46:52.966000Z",
-        "online": true,
-        "server": "NA4",
+        "online": false,
+        "server": null,
         "contributed": 525956604058,
         "contributionRank": 13,
         "guildRaidsTotal": 1599
@@ -308,8 +308,8 @@
         "uuid": "2dcec86e-7ac2-42b6-a2d1-7a3ce503817e",
         "rank": "captain",
         "joined": "2026-11-25T23:01:39.474000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA34",
         "contributed": 278655113091,
         "contributionRank": 23,
         "guildRaidsTotal": 1437
@@ -1232,8 +1232,8 @@
         "uuid": "822cfbc6-e4c2-4b1d-9879-4cd8206f8a90",
         "rank": "recruit",
         "joined": "2026-12-21T06:04:10.435000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA34",
         "contributed": 18512569193,
         "contributionRank": 72,
         "guildRaidsTotal": 4671
@@ -1539,7 +1539,7 @@
         "joined": "2024-10-28T19:08:55.996000Z",
         "online": true,
         "server": "NA24",
-        "contributed": 42148847376487,
+        "contributed": 42151439155600,
         "contributionRank": 2,
         "guildRaidsTotal": 20646
       },
@@ -1616,7 +1616,7 @@
         "joined": "2025-08-08T22:29:03.502000Z",
         "online": true,
         "server": "NA24",
-        "contributed": 13918322054680,
+        "contributed": 13920913833793,
         "contributionRank": 15,
         "guildRaidsTotal": 8269
       },
@@ -1625,9 +1625,9 @@
         "uuid": "e5b6b4e8-13fb-404d-bf63-a61cbc300247",
         "rank": "chief",
         "joined": "2024-09-06T14:03:48.112000Z",
-        "online": true,
-        "server": "AS7",
-        "contributed": 11530263322827,
+        "online": false,
+        "server": null,
+        "contributed": 11532855101940,
         "contributionRank": 17,
         "guildRaidsTotal": 6884
       },
@@ -1724,8 +1724,8 @@
         "uuid": "3fd99054-e0ac-4b45-90fb-fa194b9fae8f",
         "rank": "chief",
         "joined": "2026-07-03T23:17:16.878000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "AS10",
         "contributed": 4626328249393,
         "contributionRank": 34,
         "guildRaidsTotal": 1797
@@ -2287,7 +2287,7 @@
         "joined": "2026-12-20T11:32:37.262000Z",
         "online": true,
         "server": "NA24",
-        "contributed": 194383433475,
+        "contributed": 196975212588,
         "contributionRank": 98,
         "guildRaidsTotal": 13441
       },
@@ -2782,7 +2782,7 @@
         "joined": "2026-12-20T01:53:22.444000Z",
         "online": false,
         "server": null,
-        "contributed": 98487606294,
+        "contributed": 101079385407,
         "contributionRank": 108,
         "guildRaidsTotal": 321
       },
@@ -2820,6 +2820,17 @@
         "guildRaidsTotal": 30
       },
       {
+        "username": "Cyfleur",
+        "uuid": "5f391990-1cba-4b08-9ccc-1ce2108081ed",
+        "rank": "recruiter",
+        "joined": "2026-12-17T03:01:01.788000Z",
+        "online": true,
+        "server": "AS11",
+        "contributed": 77753373390,
+        "contributionRank": 113,
+        "guildRaidsTotal": 100
+      },
+      {
         "username": "SonOfNightFyr",
         "uuid": "293946e1-4d89-49e6-b69b-e170215d165b",
         "rank": "recruiter",
@@ -2827,19 +2838,8 @@
         "online": false,
         "server": null,
         "contributed": 75161594277,
-        "contributionRank": 113,
-        "guildRaidsTotal": 75
-      },
-      {
-        "username": "Cyfleur",
-        "uuid": "5f391990-1cba-4b08-9ccc-1ce2108081ed",
-        "rank": "recruiter",
-        "joined": "2026-12-17T03:01:01.788000Z",
-        "online": true,
-        "server": "AS7",
-        "contributed": 75161594277,
         "contributionRank": 114,
-        "guildRaidsTotal": 100
+        "guildRaidsTotal": 75
       },
       {
         "username": "Tsuyuyuki",
@@ -2880,7 +2880,7 @@
         "rank": "recruiter",
         "joined": "2026-12-21T04:47:42.100000Z",
         "online": true,
-        "server": "NA8",
+        "server": "AS11",
         "contributed": 54427361373,
         "contributionRank": 122,
         "guildRaidsTotal": 2872
@@ -3056,7 +3056,7 @@
         "rank": "recruit",
         "joined": "2026-12-21T03:06:23.721000Z",
         "online": true,
-        "server": "AS8",
+        "server": "AS11",
         "contributed": 25917791130,
         "contributionRank": 131,
         "guildRaidsTotal": 541
