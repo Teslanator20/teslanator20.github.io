@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:35:31.505Z",
+  "updated": "2026-12-22T08:40:39.051Z",
   "left": {
     "name": "Eden",
     "prefix": "EDN",
@@ -726,8 +726,8 @@
         "uuid": "578c7699-b116-4a80-bbde-7a94258cdaaf",
         "rank": "captain",
         "joined": "2026-02-15T00:56:58.565000Z",
-        "online": true,
-        "server": "AS6",
+        "online": false,
+        "server": null,
         "contributed": 12119751405,
         "contributionRank": 102,
         "guildRaidsTotal": 237
@@ -774,7 +774,7 @@
         "server": null,
         "contributed": 500213368809,
         "contributionRank": 23,
-        "guildRaidsTotal": 676
+        "guildRaidsTotal": 677
       },
       {
         "username": "The_Sonu",
@@ -1320,8 +1320,8 @@
         "uuid": "e5f65f4b-a13a-4eb6-9633-17011f13c7a3",
         "rank": "recruit",
         "joined": "2026-12-17T08:42:20.171000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "AS11",
         "contributed": 4076745,
         "contributionRank": 116,
         "guildRaidsTotal": 0
@@ -1364,7 +1364,7 @@
   "right": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 13,
+    "online": 12,
     "total": 149,
     "members": [
       {
@@ -1398,7 +1398,7 @@
         "server": "NA2",
         "contributed": 42172173388504,
         "contributionRank": 2,
-        "guildRaidsTotal": 20654
+        "guildRaidsTotal": 20655
       },
       {
         "username": "Eironn",
@@ -1475,7 +1475,7 @@
         "server": "NA2",
         "contributed": 13941648066697,
         "contributionRank": 15,
-        "guildRaidsTotal": 8277
+        "guildRaidsTotal": 8278
       },
       {
         "username": "ScuttleGod",
@@ -1582,7 +1582,7 @@
         "rank": "chief",
         "joined": "2026-07-03T23:17:16.878000Z",
         "online": true,
-        "server": "NA8",
+        "server": "NA19",
         "contributed": 4626328249393,
         "contributionRank": 34,
         "guildRaidsTotal": 1797
@@ -2110,7 +2110,7 @@
         "rank": "strategist",
         "joined": "2026-12-16T02:19:36.432000Z",
         "online": true,
-        "server": "NA2",
+        "server": "NA23",
         "contributed": 590925637764,
         "contributionRank": 80,
         "guildRaidsTotal": 5163
@@ -2146,7 +2146,7 @@
         "server": "NA2",
         "contributed": 217709445492,
         "contributionRank": 98,
-        "guildRaidsTotal": 13449
+        "guildRaidsTotal": 13450
       },
       {
         "username": "sharkgirlscarlet",
@@ -2336,6 +2336,17 @@
         "guildRaidsTotal": 409
       },
       {
+        "username": "Tisumi",
+        "uuid": "91be9a75-7398-47e0-8c4d-f79df2fc035f",
+        "rank": "captain",
+        "joined": "2026-12-16T06:14:39.624000Z",
+        "online": false,
+        "server": null,
+        "contributed": 609070592696,
+        "contributionRank": 76,
+        "guildRaidsTotal": 2930
+      },
+      {
         "username": "Dyno7314",
         "uuid": "32acca78-9806-4bb2-8342-6fee81aaa435",
         "rank": "captain",
@@ -2343,19 +2354,8 @@
         "online": false,
         "server": null,
         "contributed": 609068091555,
-        "contributionRank": 76,
-        "guildRaidsTotal": 295
-      },
-      {
-        "username": "Tisumi",
-        "uuid": "91be9a75-7398-47e0-8c4d-f79df2fc035f",
-        "rank": "captain",
-        "joined": "2026-12-16T06:14:39.624000Z",
-        "online": true,
-        "server": "NA24",
-        "contributed": 606478813583,
         "contributionRank": 77,
-        "guildRaidsTotal": 2929
+        "guildRaidsTotal": 295
       },
       {
         "username": "Aleria1",
@@ -2374,7 +2374,7 @@
         "rank": "captain",
         "joined": "2026-12-16T02:02:00.987000Z",
         "online": true,
-        "server": "NA2",
+        "server": "NA23",
         "contributed": 577968986018,
         "contributionRank": 81,
         "guildRaidsTotal": 9319
@@ -2385,7 +2385,7 @@
         "rank": "captain",
         "joined": "2026-12-16T03:40:43.730000Z",
         "online": true,
-        "server": "NA2",
+        "server": "NA23",
         "contributed": 531314718165,
         "contributionRank": 82,
         "guildRaidsTotal": 5890
@@ -2473,7 +2473,7 @@
         "rank": "captain",
         "joined": "2026-12-16T02:34:31.916000Z",
         "online": true,
-        "server": "NA2",
+        "server": "NA23",
         "contributed": 287687502575,
         "contributionRank": 93,
         "guildRaidsTotal": 3808
@@ -2573,7 +2573,7 @@
         "joined": "2026-10-15T05:08:59.349000Z",
         "online": true,
         "server": "AS7",
-        "contributed": 243948195040,
+        "contributed": 243948761952,
         "contributionRank": 96,
         "guildRaidsTotal": 439
       },
@@ -2641,7 +2641,7 @@
         "server": null,
         "contributed": 111446501859,
         "contributionRank": 107,
-        "guildRaidsTotal": 325
+        "guildRaidsTotal": 326
       },
       {
         "username": "TheGameringOP",
@@ -2674,7 +2674,7 @@
         "server": null,
         "contributed": 88120489842,
         "contributionRank": 111,
-        "guildRaidsTotal": 104
+        "guildRaidsTotal": 105
       },
       {
         "username": "Tisumi0",
@@ -2894,7 +2894,7 @@
         "server": "AS6",
         "contributed": 36284907582,
         "contributionRank": 126,
-        "guildRaidsTotal": 544
+        "guildRaidsTotal": 545
       },
       {
         "username": "Paxedo",
