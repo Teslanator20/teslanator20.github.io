@@ -1,112 +1,6 @@
 {
   "snapshots": [
     {
-      "ts": "2026-12-09T00:30:41.768Z",
-      "season": 33,
-      "left": {
-        "name": "Sequoia",
-        "prefix": "SEQ",
-        "uuid": "ee860b7c-9a1d-49cf-9f19-ab673ba0f23b",
-        "level": 271,
-        "xpPercent": 15,
-        "territories": 59,
-        "wars": 187719,
-        "raids": 184633,
-        "seasonNumber": 33,
-        "seasonSr": 10582778,
-        "online": 8,
-        "memberCount": 148,
-        "perRaid": {
-          "grootslang": {
-            "rank": 1,
-            "sr": 20787080,
-            "completions": 48642,
-            "gambits": 561190
-          },
-          "nameless": {
-            "rank": 1,
-            "sr": 28259590,
-            "completions": 67893,
-            "gambits": 755600
-          },
-          "colossus": {
-            "rank": 1,
-            "sr": 12129760,
-            "completions": 29593,
-            "gambits": 321949
-          },
-          "orphion": {
-            "rank": 1,
-            "sr": 8749430,
-            "completions": 20776,
-            "gambits": 235013
-          },
-          "fruma": {
-            "rank": 1,
-            "sr": 7446770,
-            "completions": 17729,
-            "gambits": 200354
-          }
-        },
-        "aggDamageDealt": 6410550127083,
-        "aggDamageTaken": 15410438496,
-        "aggDeaths": 146644,
-        "aggGambits": 932482,
-        "aggHealed": 863287969898
-      },
-      "right": {
-        "name": "Avicia",
-        "prefix": "AVO",
-        "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
-        "level": 143,
-        "xpPercent": 66,
-        "territories": 32,
-        "wars": 249975,
-        "raids": 40830,
-        "seasonNumber": 33,
-        "seasonSr": 7282244,
-        "online": 4,
-        "memberCount": 145,
-        "perRaid": {
-          "grootslang": {
-            "rank": 5,
-            "sr": 4142270,
-            "completions": 10315,
-            "gambits": 107879
-          },
-          "nameless": {
-            "rank": 4,
-            "sr": 5518100,
-            "completions": 13574,
-            "gambits": 145300
-          },
-          "colossus": {
-            "rank": 3,
-            "sr": 3400550,
-            "completions": 8656,
-            "gambits": 87490
-          },
-          "orphion": {
-            "rank": 5,
-            "sr": 1213180,
-            "completions": 2986,
-            "gambits": 31718
-          },
-          "fruma": {
-            "rank": 4,
-            "sr": 2131310,
-            "completions": 5299,
-            "gambits": 56225
-          }
-        },
-        "aggDamageDealt": 2167106937263,
-        "aggDamageTaken": 9115298431,
-        "aggDeaths": 62127,
-        "aggGambits": 374528,
-        "aggHealed": 384135796429
-      }
-    },
-    {
       "ts": "2026-12-09T01:00:50.905Z",
       "season": 33,
       "left": {
@@ -147233,9 +147127,115 @@
         "aggGambits": 528154,
         "aggHealed": 423503806337
       }
+    },
+    {
+      "ts": "2026-12-23T00:30:45.675Z",
+      "season": 34,
+      "left": {
+        "name": "Sequoia",
+        "prefix": "SEQ",
+        "uuid": "ee860b7c-9a1d-49cf-9f19-ab673ba0f23b",
+        "level": 272,
+        "xpPercent": 91,
+        "territories": 60,
+        "wars": 189370,
+        "raids": 186980,
+        "seasonNumber": 34,
+        "seasonSr": 705801,
+        "online": 19,
+        "memberCount": 148,
+        "perRaid": {
+          "grootslang": {
+            "rank": 1,
+            "sr": 20881750,
+            "completions": 48866,
+            "gambits": 563739
+          },
+          "nameless": {
+            "rank": 1,
+            "sr": 28311420,
+            "completions": 68018,
+            "gambits": 756985
+          },
+          "colossus": {
+            "rank": 1,
+            "sr": 12199990,
+            "completions": 29759,
+            "gambits": 323834
+          },
+          "orphion": {
+            "rank": 1,
+            "sr": 9339220,
+            "completions": 22165,
+            "gambits": 250896
+          },
+          "fruma": {
+            "rank": 1,
+            "sr": 7626460,
+            "completions": 18172,
+            "gambits": 205082
+          }
+        },
+        "aggDamageDealt": 8577817894757,
+        "aggDamageTaken": 19817158369,
+        "aggDeaths": 170811,
+        "aggGambits": 1140413,
+        "aggHealed": 1321672549676
+      },
+      "right": {
+        "name": "Avicia",
+        "prefix": "AVO",
+        "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
+        "level": 144,
+        "xpPercent": 29,
+        "territories": 4,
+        "wars": 251711,
+        "raids": 42355,
+        "seasonNumber": 34,
+        "seasonSr": 292140,
+        "online": 13,
+        "memberCount": 143,
+        "perRaid": {
+          "grootslang": {
+            "rank": 5,
+            "sr": 4217900,
+            "completions": 10496,
+            "gambits": 109890
+          },
+          "nameless": {
+            "rank": 4,
+            "sr": 5867510,
+            "completions": 14397,
+            "gambits": 154742
+          },
+          "colossus": {
+            "rank": 3,
+            "sr": 3461990,
+            "completions": 8803,
+            "gambits": 89140
+          },
+          "orphion": {
+            "rank": 5,
+            "sr": 1253490,
+            "completions": 3081,
+            "gambits": 32805
+          },
+          "fruma": {
+            "rank": 4,
+            "sr": 2245110,
+            "completions": 5578,
+            "gambits": 59254
+          }
+        },
+        "aggDamageDealt": 3816998176301,
+        "aggDamageTaken": 11031759714,
+        "aggDeaths": 77076,
+        "aggGambits": 533433,
+        "aggHealed": 425478018998
+      }
     }
   ],
-  "updated": "2026-12-23T00:25:28.311Z",
+  "updated": "2026-12-23T00:30:45.675Z",
   "config": {
     "left": {
       "name": "Sequoia",

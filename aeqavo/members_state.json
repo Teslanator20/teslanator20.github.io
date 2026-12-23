@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T00:25:28.707Z",
+  "updated": "2026-12-23T00:30:46.985Z",
   "left": {
     "name": "Aequitas",
     "prefix": "Aeq",
-    "online": 4,
+    "online": 3,
     "total": 148,
     "members": [
       {
@@ -22,8 +22,8 @@
         "uuid": "f05d3fa5-1c2c-4acf-8925-af1d4894d3d7",
         "rank": "chief",
         "joined": "2024-02-20T14:52:55.148000Z",
-        "online": true,
-        "server": "AS4",
+        "online": false,
+        "server": null,
         "contributed": 25409416133458,
         "contributionRank": 1,
         "guildRaidsTotal": 10903
@@ -893,7 +893,7 @@
         "joined": "2026-10-23T02:28:47.148000Z",
         "online": true,
         "server": "NA7",
-        "contributed": 88378561,
+        "contributed": 88444956,
         "contributionRank": 96,
         "guildRaidsTotal": 0
       },
@@ -1639,7 +1639,7 @@
   "right": {
     "name": "Avicia",
     "prefix": "AVO",
-    "online": 12,
+    "online": 13,
     "total": 143,
     "members": [
       {
@@ -1746,11 +1746,11 @@
         "uuid": "b71f6857-9e06-473b-be58-3e50289db447",
         "rank": "chief",
         "joined": "2025-06-17T07:11:31.184000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA28",
         "contributed": 3828933655323,
         "contributionRank": 10,
-        "guildRaidsTotal": 0
+        "guildRaidsTotal": 1749
       },
       {
         "username": "Antragos",
@@ -1769,7 +1769,7 @@
         "rank": "chief",
         "joined": "2025-07-02T19:02:45.000000Z",
         "online": true,
-        "server": "NA27",
+        "server": "NA2",
         "contributed": 2356191459990,
         "contributionRank": 14,
         "guildRaidsTotal": 1198
@@ -1857,7 +1857,7 @@
         "rank": "chief",
         "joined": "2026-02-07T18:58:13.253000Z",
         "online": true,
-        "server": "NA2",
+        "server": "NA3",
         "contributed": 902539485329,
         "contributionRank": 26,
         "guildRaidsTotal": 761
@@ -2231,7 +2231,7 @@
         "rank": "captain",
         "joined": "2026-07-10T12:57:33.094000Z",
         "online": true,
-        "server": "NA33",
+        "server": "NA7",
         "contributed": 731003341823,
         "contributionRank": 33,
         "guildRaidsTotal": 316
@@ -2334,17 +2334,6 @@
         "contributed": 275091508091,
         "contributionRank": 51,
         "guildRaidsTotal": 107
-      },
-      {
-        "username": "NoPoet",
-        "uuid": "212d23f0-d708-4ee3-9aa3-4dd259fa531d",
-        "rank": "captain",
-        "joined": "2025-10-22T09:40:52.120000Z",
-        "online": true,
-        "server": "NA8",
-        "contributed": 255663427867,
-        "contributionRank": 53,
-        "guildRaidsTotal": 210
       },
       {
         "username": "JoeZaEskimo",
@@ -2649,10 +2638,21 @@
         "rank": "captain",
         "joined": "2026-11-25T23:34:48.370000Z",
         "online": true,
-        "server": "NA30",
+        "server": "EU11",
         "contributed": 0,
         "contributionRank": 130,
         "guildRaidsTotal": 183
+      },
+      {
+        "username": "NoPoet",
+        "uuid": "212d23f0-d708-4ee3-9aa3-4dd259fa531d",
+        "rank": "recruiter",
+        "joined": "2025-10-22T09:40:52.120000Z",
+        "online": false,
+        "server": null,
+        "contributed": 255663427867,
+        "contributionRank": 53,
+        "guildRaidsTotal": 210
       },
       {
         "username": "bbisim",
@@ -3177,7 +3177,7 @@
         "rank": "recruit",
         "joined": "2026-12-16T11:28:16.303000Z",
         "online": true,
-        "server": "NA3",
+        "server": "NA7",
         "contributed": 136943406,
         "contributionRank": 114,
         "guildRaidsTotal": 0
@@ -3198,8 +3198,8 @@
         "uuid": "e6e8ae90-6998-407c-bafa-e84a1722243b",
         "rank": "recruit",
         "joined": "2026-12-17T04:04:40.255000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA7",
         "contributed": 0,
         "contributionRank": 139,
         "guildRaidsTotal": 0
