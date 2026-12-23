@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T07:25:41.928Z",
+  "updated": "2026-12-23T07:30:52.849Z",
   "left": {
     "name": "Hesperides",
     "prefix": "HSP",
-    "online": 12,
+    "online": 10,
     "total": 139,
     "members": [
       {
@@ -110,8 +110,8 @@
         "uuid": "3c3887e8-caa9-4b2b-83e2-9f6faa1113fb",
         "rank": "strategist",
         "joined": "2026-02-18T03:07:40.370000Z",
-        "online": true,
-        "server": "NA21",
+        "online": false,
+        "server": null,
         "contributed": 1144815066436,
         "contributionRank": 6,
         "guildRaidsTotal": 3476
@@ -298,7 +298,7 @@
         "rank": "captain",
         "joined": "2026-07-17T03:04:27.148000Z",
         "online": true,
-        "server": "NA23",
+        "server": "NA34",
         "contributed": 317403225560,
         "contributionRank": 20,
         "guildRaidsTotal": 1193
@@ -319,8 +319,8 @@
         "uuid": "e898a10b-4bdc-4673-b4d6-3a1282d43cfb",
         "rank": "captain",
         "joined": "2026-10-17T17:08:54.397000Z",
-        "online": true,
-        "server": "NA5",
+        "online": false,
+        "server": null,
         "contributed": 254561967828,
         "contributionRank": 24,
         "guildRaidsTotal": 396
@@ -804,7 +804,7 @@
         "rank": "recruiter",
         "joined": "2026-12-21T06:04:10.435000Z",
         "online": true,
-        "server": "NA8",
+        "server": "NA26",
         "contributed": 57486399073,
         "contributionRank": 48,
         "guildRaidsTotal": 4711
@@ -1540,8 +1540,8 @@
   "right": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 12,
-    "total": 148,
+    "online": 14,
+    "total": 149,
     "members": [
       {
         "username": "GaztheCat",
@@ -1647,8 +1647,8 @@
         "uuid": "070af99c-cd21-4923-92e4-8809b3d99f0d",
         "rank": "chief",
         "joined": "2025-08-08T22:29:03.502000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "AS6",
         "contributed": 14027176777426,
         "contributionRank": 15,
         "guildRaidsTotal": 8311
@@ -2275,10 +2275,10 @@
         "rank": "strategist",
         "joined": "2026-12-16T02:19:36.432000Z",
         "online": true,
-        "server": "NA7",
-        "contributed": 681637906719,
+        "server": "NA4",
+        "contributed": 684229685832,
         "contributionRank": 74,
-        "guildRaidsTotal": 5198
+        "guildRaidsTotal": 5199
       },
       {
         "username": "TM20",
@@ -2506,10 +2506,10 @@
         "rank": "captain",
         "joined": "2026-12-16T02:02:00.987000Z",
         "online": true,
-        "server": "NA7",
-        "contributed": 658314138521,
+        "server": "NA4",
+        "contributed": 660905917634,
         "contributionRank": 76,
-        "guildRaidsTotal": 9350
+        "guildRaidsTotal": 9351
       },
       {
         "username": "Rellimkaz",
@@ -2561,10 +2561,10 @@
         "rank": "captain",
         "joined": "2026-12-16T03:40:43.730000Z",
         "online": true,
-        "server": "NA7",
-        "contributed": 572783183973,
+        "server": "NA4",
+        "contributed": 575374963086,
         "contributionRank": 83,
-        "guildRaidsTotal": 5906
+        "guildRaidsTotal": 5907
       },
       {
         "username": "JohnBleu",
@@ -2738,7 +2738,7 @@
         "joined": "2026-10-15T05:08:59.349000Z",
         "online": true,
         "server": "AS2",
-        "contributed": 243952737407,
+        "contributed": 243952794995,
         "contributionRank": 96,
         "guildRaidsTotal": 439
       },
@@ -3169,6 +3169,17 @@
         "server": "NA35",
         "contributed": 0,
         "contributionRank": 148,
+        "guildRaidsTotal": 0
+      },
+      {
+        "username": "Plant",
+        "uuid": "997144e4-c7f7-4b51-85fe-d2023dfce57b",
+        "rank": "recruit",
+        "joined": "2026-12-23T07:26:33.228000Z",
+        "online": true,
+        "server": "NA4",
+        "contributed": 0,
+        "contributionRank": 149,
         "guildRaidsTotal": 0
       }
     ]
