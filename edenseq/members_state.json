@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:01:02.182Z",
+  "updated": "2026-12-25T04:05:33.280Z",
   "left": {
     "name": "Eden",
     "prefix": "EDN",
@@ -627,8 +627,8 @@
         "uuid": "fa1e9bc0-7f99-4a15-8944-1af0ca717cc2",
         "rank": "captain",
         "joined": "2026-11-18T07:45:15.632000Z",
-        "online": true,
-        "server": "AS1",
+        "online": false,
+        "server": null,
         "contributed": 163282841878,
         "contributionRank": 48,
         "guildRaidsTotal": 64
@@ -1320,8 +1320,8 @@
         "uuid": "a62315c3-9508-4c27-b61d-38c782c74485",
         "rank": "recruit",
         "joined": "2026-12-18T07:00:25.071000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "AS9",
         "contributed": 0,
         "contributionRank": 119,
         "guildRaidsTotal": 0
@@ -1331,7 +1331,7 @@
   "right": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 14,
+    "online": 13,
     "total": 150,
     "members": [
       {
@@ -2032,11 +2032,11 @@
         "uuid": "69a7a6f2-e3a1-4226-8bad-4d51e14659d8",
         "rank": "strategist",
         "joined": "2026-12-16T02:19:36.432000Z",
-        "online": true,
-        "server": "AS9",
+        "online": false,
+        "server": null,
         "contributed": 971917167375,
         "contributionRank": 67,
-        "guildRaidsTotal": 5310
+        "guildRaidsTotal": 0
       },
       {
         "username": "Kira_Diamond_",
