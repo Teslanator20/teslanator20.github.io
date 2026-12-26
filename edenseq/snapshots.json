@@ -24381,112 +24381,6 @@
       }
     },
     {
-      "ts": "2026-12-23T14:05:36.414Z",
-      "season": 34,
-      "left": {
-        "name": "Eden",
-        "prefix": "EDN",
-        "uuid": "221efb28-7f93-4d5d-b219-9ddf43f7418b",
-        "level": 140,
-        "xpPercent": 73,
-        "territories": 42,
-        "wars": 49393,
-        "raids": 61289,
-        "seasonNumber": 34,
-        "seasonSr": 220682,
-        "online": 7,
-        "memberCount": 122,
-        "perRaid": {
-          "grootslang": {
-            "rank": 4,
-            "sr": 4754730,
-            "completions": 11427,
-            "gambits": 126186
-          },
-          "nameless": {
-            "rank": 3,
-            "sr": 9979290,
-            "completions": 24025,
-            "gambits": 265815
-          },
-          "colossus": {
-            "rank": 8,
-            "sr": 2668330,
-            "completions": 6462,
-            "gambits": 70960
-          },
-          "orphion": {
-            "rank": 3,
-            "sr": 3189280,
-            "completions": 7669,
-            "gambits": 84996
-          },
-          "fruma": {
-            "rank": 2,
-            "sr": 4830710,
-            "completions": 11706,
-            "gambits": 128746
-          }
-        },
-        "aggDamageDealt": 3841770719890,
-        "aggDamageTaken": 8255359726,
-        "aggDeaths": 70674,
-        "aggGambits": 425514,
-        "aggHealed": 462490334878
-      },
-      "right": {
-        "name": "Sequoia",
-        "prefix": "SEQ",
-        "uuid": "ee860b7c-9a1d-49cf-9f19-ab673ba0f23b",
-        "level": 273,
-        "xpPercent": 2,
-        "territories": 60,
-        "wars": 189414,
-        "raids": 187158,
-        "seasonNumber": 34,
-        "seasonSr": 794896,
-        "online": 11,
-        "memberCount": 149,
-        "perRaid": {
-          "grootslang": {
-            "rank": 1,
-            "sr": 20888400,
-            "completions": 48882,
-            "gambits": 563918
-          },
-          "nameless": {
-            "rank": 1,
-            "sr": 28322210,
-            "completions": 68043,
-            "gambits": 757278
-          },
-          "colossus": {
-            "rank": 1,
-            "sr": 12208790,
-            "completions": 29779,
-            "gambits": 324074
-          },
-          "orphion": {
-            "rank": 1,
-            "sr": 9368310,
-            "completions": 22235,
-            "gambits": 251679
-          },
-          "fruma": {
-            "rank": 1,
-            "sr": 7646380,
-            "completions": 18219,
-            "gambits": 205619
-          }
-        },
-        "aggDamageDealt": 8725893584859,
-        "aggDamageTaken": 20159047342,
-        "aggDeaths": 176064,
-        "aggGambits": 1158434,
-        "aggHealed": 1311112070344
-      }
-    },
-    {
       "ts": "2026-12-23T14:10:41.247Z",
       "season": 34,
       "left": {
@@ -117341,9 +117235,115 @@
         "aggGambits": 1234375,
         "aggHealed": 1315183036260
       }
+    },
+    {
+      "ts": "2026-12-26T14:05:37.018Z",
+      "season": 34,
+      "left": {
+        "name": "Eden",
+        "prefix": "EDN",
+        "uuid": "221efb28-7f93-4d5d-b219-9ddf43f7418b",
+        "level": 140,
+        "xpPercent": 82,
+        "territories": 0,
+        "wars": 49503,
+        "raids": 61598,
+        "seasonNumber": 34,
+        "seasonSr": 300728,
+        "online": 3,
+        "memberCount": 116,
+        "perRaid": {
+          "grootslang": {
+            "rank": 4,
+            "sr": 4779480,
+            "completions": 11487,
+            "gambits": 126838
+          },
+          "nameless": {
+            "rank": 3,
+            "sr": 10013520,
+            "completions": 24108,
+            "gambits": 266723
+          },
+          "colossus": {
+            "rank": 8,
+            "sr": 2674070,
+            "completions": 6476,
+            "gambits": 71114
+          },
+          "orphion": {
+            "rank": 3,
+            "sr": 3192210,
+            "completions": 7676,
+            "gambits": 85075
+          },
+          "fruma": {
+            "rank": 2,
+            "sr": 4889410,
+            "completions": 11851,
+            "gambits": 130280
+          }
+        },
+        "aggDamageDealt": 2725766973411,
+        "aggDamageTaken": 6556940408,
+        "aggDeaths": 50456,
+        "aggGambits": 314616,
+        "aggHealed": 364968814017
+      },
+      "right": {
+        "name": "Sequoia",
+        "prefix": "SEQ",
+        "uuid": "ee860b7c-9a1d-49cf-9f19-ab673ba0f23b",
+        "level": 273,
+        "xpPercent": 75,
+        "territories": 60,
+        "wars": 189725,
+        "raids": 188100,
+        "seasonNumber": 34,
+        "seasonSr": 1332978,
+        "online": 11,
+        "memberCount": 148,
+        "perRaid": {
+          "grootslang": {
+            "rank": 1,
+            "sr": 20929950,
+            "completions": 48978,
+            "gambits": 565046
+          },
+          "nameless": {
+            "rank": 1,
+            "sr": 28327460,
+            "completions": 68056,
+            "gambits": 757413
+          },
+          "colossus": {
+            "rank": 1,
+            "sr": 12225200,
+            "completions": 29818,
+            "gambits": 324517
+          },
+          "orphion": {
+            "rank": 1,
+            "sr": 9625130,
+            "completions": 22831,
+            "gambits": 258639
+          },
+          "fruma": {
+            "rank": 1,
+            "sr": 7728020,
+            "completions": 18417,
+            "gambits": 207799
+          }
+        },
+        "aggDamageDealt": 9483792542884,
+        "aggDamageTaken": 21282299611,
+        "aggDeaths": 189527,
+        "aggGambits": 1234375,
+        "aggHealed": 1315183036260
+      }
     }
   ],
-  "updated": "2026-12-26T14:00:51.733Z",
+  "updated": "2026-12-26T14:05:37.018Z",
   "config": {
     "left": {
       "name": "Eden",
