@@ -1,112 +1,6 @@
 {
   "snapshots": [
     {
-      "ts": "2026-12-15T07:00:55.452Z",
-      "season": 33,
-      "left": {
-        "name": "Aequitas",
-        "prefix": "Aeq",
-        "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
-        "level": 192,
-        "xpPercent": 88,
-        "territories": 41,
-        "wars": 187312,
-        "raids": 99574,
-        "seasonNumber": 33,
-        "seasonSr": 3986338,
-        "online": 6,
-        "memberCount": 149,
-        "perRaid": {
-          "grootslang": {
-            "rank": 2,
-            "sr": 10196520,
-            "completions": 24281,
-            "gambits": 272235
-          },
-          "nameless": {
-            "rank": 2,
-            "sr": 25342690,
-            "completions": 60501,
-            "gambits": 677544
-          },
-          "colossus": {
-            "rank": 5,
-            "sr": 2948830,
-            "completions": 7422,
-            "gambits": 76626
-          },
-          "orphion": {
-            "rank": 12,
-            "sr": 670030,
-            "completions": 1678,
-            "gambits": 17413
-          },
-          "fruma": {
-            "rank": 3,
-            "sr": 2375050,
-            "completions": 5692,
-            "gambits": 63629
-          }
-        },
-        "aggDamageDealt": 3143897723010,
-        "aggDamageTaken": 7123207298,
-        "aggDeaths": 71423,
-        "aggGambits": 388599,
-        "aggHealed": 211027141798
-      },
-      "right": {
-        "name": "Avicia",
-        "prefix": "AVO",
-        "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
-        "level": 143,
-        "xpPercent": 89,
-        "territories": 1,
-        "wars": 250204,
-        "raids": 41489,
-        "seasonNumber": 33,
-        "seasonSr": 8875548,
-        "online": 8,
-        "memberCount": 144,
-        "perRaid": {
-          "grootslang": {
-            "rank": 5,
-            "sr": 4188310,
-            "completions": 10422,
-            "gambits": 109121
-          },
-          "nameless": {
-            "rank": 4,
-            "sr": 5689880,
-            "completions": 13974,
-            "gambits": 149958
-          },
-          "colossus": {
-            "rank": 3,
-            "sr": 3411350,
-            "completions": 8682,
-            "gambits": 87777
-          },
-          "orphion": {
-            "rank": 5,
-            "sr": 1230620,
-            "completions": 3027,
-            "gambits": 32187
-          },
-          "fruma": {
-            "rank": 4,
-            "sr": 2166750,
-            "completions": 5384,
-            "gambits": 57179
-          }
-        },
-        "aggDamageDealt": 2026045532082,
-        "aggDamageTaken": 8555244037,
-        "aggDeaths": 58775,
-        "aggGambits": 346456,
-        "aggHealed": 349027668760
-      }
-    },
-    {
       "ts": "2026-12-15T07:30:41.507Z",
       "season": 33,
       "left": {
@@ -148187,9 +148081,115 @@
         "aggGambits": 552061,
         "aggHealed": 418058907919
       }
+    },
+    {
+      "ts": "2026-12-29T07:05:33.482Z",
+      "season": 34,
+      "left": {
+        "name": "Aequitas",
+        "prefix": "Aeq",
+        "uuid": "0dd24dcc-370c-4e27-a1b4-2dfa92e76667",
+        "level": 193,
+        "xpPercent": 3,
+        "territories": 0,
+        "wars": 187349,
+        "raids": 100020,
+        "seasonNumber": 34,
+        "seasonSr": 38813,
+        "online": 4,
+        "memberCount": 143,
+        "perRaid": {
+          "grootslang": {
+            "rank": 2,
+            "sr": 10199590,
+            "completions": 24289,
+            "gambits": 272312
+          },
+          "nameless": {
+            "rank": 2,
+            "sr": 25390330,
+            "completions": 60623,
+            "gambits": 678752
+          },
+          "colossus": {
+            "rank": 5,
+            "sr": 2999870,
+            "completions": 7546,
+            "gambits": 77991
+          },
+          "orphion": {
+            "rank": 13,
+            "sr": 670360,
+            "completions": 1679,
+            "gambits": 17421
+          },
+          "fruma": {
+            "rank": 3,
+            "sr": 2451770,
+            "completions": 5883,
+            "gambits": 65669
+          }
+        },
+        "aggDamageDealt": 2499886143880,
+        "aggDamageTaken": 6011620503,
+        "aggDeaths": 60435,
+        "aggGambits": 337573,
+        "aggHealed": 191614659570
+      },
+      "right": {
+        "name": "Avicia",
+        "prefix": "AVO",
+        "uuid": "00ccf9d3-6670-4cd7-a447-f7fec684129d",
+        "level": 144,
+        "xpPercent": 70,
+        "territories": 3,
+        "wars": 253829,
+        "raids": 43343,
+        "seasonNumber": 34,
+        "seasonSr": 725273,
+        "online": 7,
+        "memberCount": 144,
+        "perRaid": {
+          "grootslang": {
+            "rank": 5,
+            "sr": 4246590,
+            "completions": 10563,
+            "gambits": 110662
+          },
+          "nameless": {
+            "rank": 4,
+            "sr": 6034350,
+            "completions": 14798,
+            "gambits": 159221
+          },
+          "colossus": {
+            "rank": 3,
+            "sr": 3466120,
+            "completions": 8813,
+            "gambits": 89248
+          },
+          "orphion": {
+            "rank": 5,
+            "sr": 1281750,
+            "completions": 3149,
+            "gambits": 33562
+          },
+          "fruma": {
+            "rank": 4,
+            "sr": 2420170,
+            "completions": 6019,
+            "gambits": 63843
+          }
+        },
+        "aggDamageDealt": 3978657264187,
+        "aggDamageTaken": 11242500526,
+        "aggDeaths": 78983,
+        "aggGambits": 552079,
+        "aggHealed": 418067204047
+      }
     }
   ],
-  "updated": "2026-12-29T07:00:55.173Z",
+  "updated": "2026-12-29T07:05:33.482Z",
   "config": {
     "left": {
       "name": "Aequitas",
