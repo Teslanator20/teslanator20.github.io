@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T02:20:31.867Z",
+  "updated": "2027-01-01T02:25:46.499Z",
   "left": {
     "name": "Hesperides",
     "prefix": "HSP",
-    "online": 14,
+    "online": 15,
     "total": 132,
     "members": [
       {
@@ -121,8 +121,8 @@
         "uuid": "faaea5b2-38ca-4acb-ab6c-dfabba3c279a",
         "rank": "strategist",
         "joined": "2024-11-20T21:09:12.420000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA25",
         "contributed": 1239101011189,
         "contributionRank": 7,
         "guildRaidsTotal": 4993
@@ -210,7 +210,7 @@
         "rank": "captain",
         "joined": "2026-12-07T00:42:30.675000Z",
         "online": true,
-        "server": "NA19",
+        "server": "NA25",
         "contributed": 750056360413,
         "contributionRank": 10,
         "guildRaidsTotal": 1746
@@ -232,7 +232,7 @@
         "rank": "captain",
         "joined": "2026-01-18T21:46:52.966000Z",
         "online": true,
-        "server": "NA7",
+        "server": "NA25",
         "contributed": 644239742288,
         "contributionRank": 12,
         "guildRaidsTotal": 1710
@@ -254,7 +254,7 @@
         "rank": "captain",
         "joined": "2026-03-05T04:37:16.337000Z",
         "online": true,
-        "server": "NA19",
+        "server": "NA25",
         "contributed": 533332208773,
         "contributionRank": 16,
         "guildRaidsTotal": 1996
@@ -319,8 +319,8 @@
         "uuid": "132c2b11-60c2-4cb5-a1e6-2891ed3f06f0",
         "rank": "captain",
         "joined": "2025-10-29T21:04:26.410000Z",
-        "online": true,
-        "server": "NA19",
+        "online": false,
+        "server": null,
         "contributed": 335940166381,
         "contributionRank": 25,
         "guildRaidsTotal": 933
@@ -452,7 +452,7 @@
         "rank": "captain",
         "joined": "2026-08-12T02:41:10.730000Z",
         "online": true,
-        "server": "NA23",
+        "server": "NA8",
         "contributed": 141370827439,
         "contributionRank": 43,
         "guildRaidsTotal": 308
@@ -737,8 +737,8 @@
         "uuid": "d110fb65-243e-490d-bc82-eaad7992d06c",
         "rank": "captain",
         "joined": "2026-12-27T07:33:50.992000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA26",
         "contributed": 0,
         "contributionRank": 130,
         "guildRaidsTotal": 35
@@ -1035,7 +1035,7 @@
         "rank": "recruiter",
         "joined": "2026-12-22T18:42:11.016000Z",
         "online": true,
-        "server": "EU9",
+        "server": "EU2",
         "contributed": 12737134813,
         "contributionRank": 91,
         "guildRaidsTotal": 130
@@ -1463,7 +1463,7 @@
   "right": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 12,
+    "online": 14,
     "total": 150,
     "members": [
       {
@@ -1473,7 +1473,7 @@
         "joined": "2023-03-14T19:21:11.556000Z",
         "online": true,
         "server": "NA24",
-        "contributed": 43057635457425,
+        "contributed": 43060227236538,
         "contributionRank": 2,
         "guildRaidsTotal": 20756
       },
@@ -1671,7 +1671,7 @@
         "joined": "2026-07-03T23:17:16.878000Z",
         "online": true,
         "server": "EU6",
-        "contributed": 5295007260547,
+        "contributed": 5297599039660,
         "contributionRank": 30,
         "guildRaidsTotal": 2057
       },
@@ -1693,7 +1693,7 @@
         "joined": "2026-06-11T21:50:58.261000Z",
         "online": true,
         "server": "NA24",
-        "contributed": 3828163195785,
+        "contributed": 3830754974898,
         "contributionRank": 37,
         "guildRaidsTotal": 1485
       },
@@ -1770,7 +1770,7 @@
         "joined": "2025-04-14T19:24:06.525000Z",
         "online": false,
         "server": null,
-        "contributed": 1946969140375,
+        "contributed": 1949560919488,
         "contributionRank": 55,
         "guildRaidsTotal": 0
       },
@@ -2342,7 +2342,7 @@
         "joined": "2026-12-11T23:06:58.561000Z",
         "online": true,
         "server": "EU6",
-        "contributed": 1982711021445,
+        "contributed": 1985302800558,
         "contributionRank": 53,
         "guildRaidsTotal": 1182
       },
@@ -2375,7 +2375,7 @@
         "joined": "2026-12-16T06:14:39.624000Z",
         "online": true,
         "server": "NA24",
-        "contributed": 1643190890510,
+        "contributed": 1645782669623,
         "contributionRank": 61,
         "guildRaidsTotal": 3332
       },
@@ -2406,8 +2406,8 @@
         "uuid": "82d063a8-0349-44e4-9c36-2373ecdb4aad",
         "rank": "captain",
         "joined": "2026-12-16T01:56:31.363000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA3",
         "contributed": 1153341705285,
         "contributionRank": 69,
         "guildRaidsTotal": 6123
@@ -2787,6 +2787,17 @@
         "guildRaidsTotal": 87
       },
       {
+        "username": "Racing_MC",
+        "uuid": "68c5f2cf-dfa3-4ee5-90ca-547771aac986",
+        "rank": "recruiter",
+        "joined": "2026-12-14T15:48:52.675000Z",
+        "online": true,
+        "server": "NA24",
+        "contributed": 150323188554,
+        "contributionRank": 113,
+        "guildRaidsTotal": 78
+      },
+      {
         "username": "TheGameringOP",
         "uuid": "45c3d3c1-3dba-4a61-872b-9273510f5748",
         "rank": "recruiter",
@@ -2794,19 +2805,8 @@
         "online": false,
         "server": null,
         "contributed": 147834530732,
-        "contributionRank": 113,
-        "guildRaidsTotal": 65
-      },
-      {
-        "username": "Racing_MC",
-        "uuid": "68c5f2cf-dfa3-4ee5-90ca-547771aac986",
-        "rank": "recruiter",
-        "joined": "2026-12-14T15:48:52.675000Z",
-        "online": true,
-        "server": "NA24",
-        "contributed": 147731409441,
         "contributionRank": 114,
-        "guildRaidsTotal": 78
+        "guildRaidsTotal": 65
       },
       {
         "username": "okaken777",
@@ -3013,7 +3013,7 @@
         "joined": "2026-12-27T07:38:36.770000Z",
         "online": true,
         "server": "EU6",
-        "contributed": 57019140486,
+        "contributed": 59610919599,
         "contributionRank": 130,
         "guildRaidsTotal": 680
       },
@@ -3055,8 +3055,8 @@
         "uuid": "74d8b18f-5337-47d9-8137-90a095780daf",
         "rank": "recruit",
         "joined": "2026-12-17T14:43:24.656000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "EU9",
         "contributed": 18143431055,
         "contributionRank": 138,
         "guildRaidsTotal": 8
